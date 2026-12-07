@@ -1,0 +1,82 @@
+# Breeze Fluent Panel Collection (KDE Plasma 6)
+
+![Breeze Fluent Panel Collection Preview](Colors_Palette.jpeg)
+
+A collection of **15 minimalist Plasma Styles** for **KDE Plasma 6** inspired by the classic Windows 10 taskbar color palette, tuned for high contrast with white taskbar icons and text.
+
+Disclaimer: Windows is a registered trademark of Microsoft Corporation. This is an independent community theme inspired by its color palette and is not affiliated with or endorsed by Microsoft.
+
+Each style applies a rich accent color exclusively to your panel/taskbar—supporting **Opaque**, **Adaptive**, and **Translucent** panel modes—while keeping the clean **Breeze Dark** look for windows, menus, and pop-ups with zero third-party widgets or background scripts.
+
+---
+
+## Available Colors
+
+| Theme Name | Style ID | HEX | RGB |
+| :--- | :--- | :---: | :---: |
+| **Breeze Fluent Navy Blue** | `breeze-fluent-navy-blue` | `#10253F` | `16, 37, 63` |
+| **Breeze Fluent Default Blue** | `breeze-fluent-default-blue` | `#005A9E` | `0, 90, 158` |
+| **Breeze Fluent Cobalt** | `breeze-fluent-cobalt` | `#004E8C` | `0, 78, 140` |
+| **Breeze Fluent Teal** | `breeze-fluent-teal` | `#005F56` | `0, 95, 86` |
+| **Breeze Fluent Dark Mint** | `breeze-fluent-mint-dark` | `#016658` | `1, 102, 88` |
+| **Breeze Fluent Emerald** | `breeze-fluent-emerald` | `#0C5E0C` | `12, 94, 12` |
+| **Breeze Fluent Crimson** | `breeze-fluent-crimson` | `#A80E1A` | `168, 14, 26` |
+| **Breeze Fluent Brick Red** | `breeze-fluent-brick-red` | `#962225` | `150, 34, 37` |
+| **Breeze Fluent Plum** | `breeze-fluent-plum` | `#661173` | `102, 17, 115` |
+| **Breeze Fluent Iris** | `breeze-fluent-iris` | `#4B49A6` | `75, 73, 166` |
+| **Breeze Fluent Violet** | `breeze-fluent-violet` | `#563880` | `86, 56, 128` |
+| **Breeze Fluent Slate** | `breeze-fluent-slate` | `#3A3837` | `58, 56, 55` |
+| **Breeze Fluent Steel** | `breeze-fluent-steel` | `#3C4552` | `60, 69, 82` |
+| **Breeze Fluent Storm** | `breeze-fluent-storm` | `#363E42` | `54, 62, 66` |
+| **Breeze Fluent Charcoal** | `breeze-fluent-charcoal` | `#181818` | `24, 24, 24` |
+
+---
+
+## Method 1: Install All Colors via Script (Recommended)
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com
+   cd breeze-fluent-panels-plasma6
+   ```
+
+2. Run the automated installer (builds and installs all 15 styles locally):
+   ```bash
+   chmod +x build-fluent-styles.sh install-all.sh
+   ./install-all.sh
+   ```
+
+3. Open **System Settings > Colors & Themes > Plasma Style** and select any **Breeze Fluent** variant.
+4. *(Optional)* Right-click your panel > **Show Panel Configuration** > **Opacity** to switch between **Opaque**, **Adaptive**, or **Translucent**.
+
+---
+
+## Method 2: Install a Single Color Manually
+
+If you only want one specific color without cloning the repository:
+
+1. Download the desired `.tar.gz` archive from the **[Releases](https://github.com)** page (or directly from the **KDE Store**).
+2. Extract it into your local Plasma themes directory:
+   ```bash
+   tar -xzf breeze-fluent-default-blue.tar.gz -C ~/.local/share/plasma/desktoptheme/
+   ```
+3. Select it in **System Settings > Colors & Themes > Plasma Style**.
+
+---
+
+## Building Packages from Scratch
+
+To regenerate the `.tar.gz` archives inside the `dist/` directory:
+
+```bash
+./build-fluent-styles.sh
+```
+
+---
+
+## License & Disclaimer
+
+* **License:** Licensed under **LGPL-2.1+**, matching the upstream KDE Breeze theme.
+* **Disclaimer:** Windows is a registered trademark of Microsoft Corporation. This is an independent open-source community project inspired by its classic color palette and is not affiliated with, endorsed, or sponsored by Microsoft.
+
+
