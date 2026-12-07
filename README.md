@@ -4,8 +4,6 @@
 
 A collection of **15 minimalist Plasma Styles** for **KDE Plasma 6** inspired by the classic Windows 10 taskbar color palette, tuned for high contrast with white taskbar icons and text.
 
-Disclaimer: Windows is a registered trademark of Microsoft Corporation. This is an independent community theme inspired by its color palette and is not affiliated with or endorsed by Microsoft.
-
 Each style applies a rich accent color exclusively to your panel/taskbar—supporting **Opaque**, **Adaptive**, and **Translucent** panel modes—while keeping the clean **Breeze Dark** look for windows, menus, and pop-ups with zero third-party widgets or background scripts.
 
 ---
