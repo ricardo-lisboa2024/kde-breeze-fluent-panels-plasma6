@@ -37,7 +37,7 @@ Each style applies a rich accent color exclusively to your panel/taskbar—suppo
 1. Clone this repository:
    ```bash
    git clone https://github.com
-   cd breeze-fluent-panels-plasma6
+   cd kde-breeze-fluent-panels-plasma6
    ```
 
 2. Run the automated installer (builds and installs all 15 styles locally):
