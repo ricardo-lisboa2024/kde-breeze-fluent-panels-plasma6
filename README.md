@@ -6,6 +6,16 @@ A collection of **15 minimalist Plasma Styles** for **KDE Plasma 6** inspired by
 
 Each style applies a rich accent color exclusively to your panel/taskbar—supporting **Opaque**, **Adaptive**, and **Translucent** panel modes—while keeping the clean **Breeze Dark** look for windows, menus, and pop-ups with zero third-party widgets or background scripts.
 
+## Requirements
+
+- KDE Plasma 6 with the Breeze Dark theme, shipped with the desktop
+  (`/usr/share/plasma/desktoptheme/breeze-dark`). The build script copies it.
+- `bash`, `tar` and `sed`.
+- `kbuildsycoca6` (package `kservice`) to refresh the style list right away;
+  without it, log out and back in.
+- No root access: the styles are installed under
+  `~/.local/share/plasma/desktoptheme/`.
+
 ---
 
 ## Available Colors
@@ -16,7 +26,7 @@ Each style applies a rich accent color exclusively to your panel/taskbar—suppo
 | **Breeze Fluent Default Blue** | `breeze-fluent-default-blue` | `#005A9E` | `0, 90, 158` |
 | **Breeze Fluent Cobalt** | `breeze-fluent-cobalt` | `#004E8C` | `0, 78, 140` |
 | **Breeze Fluent Teal** | `breeze-fluent-teal` | `#005F56` | `0, 95, 86` |
-| **Breeze Fluent Dark Mint** | `breeze-fluent-mint-dark` | `#016658` | `1, 102, 88` |
+| **Breeze Fluent Mint Dark** | `breeze-fluent-mint-dark` | `#016658` | `1, 102, 88` |
 | **Breeze Fluent Emerald** | `breeze-fluent-emerald` | `#0C5E0C` | `12, 94, 12` |
 | **Breeze Fluent Crimson** | `breeze-fluent-crimson` | `#A80E1A` | `168, 14, 26` |
 | **Breeze Fluent Brick Red** | `breeze-fluent-brick-red` | `#962225` | `150, 34, 37` |
@@ -34,7 +44,7 @@ Each style applies a rich accent color exclusively to your panel/taskbar—suppo
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/ricardo-lisboa2024/kde-breeze-fluent-panels-plasma6.git
    cd kde-breeze-fluent-panels-plasma6
    ```
 
@@ -53,7 +63,7 @@ Each style applies a rich accent color exclusively to your panel/taskbar—suppo
 
 If you only want one specific color without cloning the repository:
 
-1. Download the desired `.tar.gz` archive from the **[Releases](https://github.com)** page (or directly from the **KDE Store**).
+1. Download the desired `.tar.gz` archive from the **[Releases](https://github.com/ricardo-lisboa2024/kde-breeze-fluent-panels-plasma6/releases)** page (or directly from the **KDE Store**).
 2. Extract it into your local Plasma themes directory:
    ```bash
    tar -xzf breeze-fluent-default-blue.tar.gz -C ~/.local/share/plasma/desktoptheme/
@@ -68,6 +78,14 @@ To regenerate the `.tar.gz` archives inside the `dist/` directory:
 
 ```bash
 ./build-fluent-styles.sh
+```
+
+The archives in `dist/` are committed output of that script, so commit them
+again after changing the palette or the metadata. The author name written into
+each `metadata.json` can be overridden:
+
+```bash
+AUTHOR="Your Name" ./build-fluent-styles.sh
 ```
 
 ---
