@@ -74,7 +74,16 @@ To regenerate the `.tar.gz` archives inside the `dist/` directory:
 
 ## License & Disclaimer
 
-* **License:** Licensed under **LGPL-2.1+**, matching the upstream KDE Breeze theme.
-* **Disclaimer:** Windows is a registered trademark of Microsoft Corporation. This is an independent open-source community project inspired by its classic color palette and is not affiliated with, endorsed, or sponsored by Microsoft.
+Copyright (C) 2026 Ricardo Lisboa
+
+The Plasma styles are licensed under the **GNU Lesser General Public License,
+version 2.1 or any later version** (LGPL-2.1-or-later), matching the upstream
+KDE Breeze theme they are derived from: the build script copies
+`/usr/share/plasma/desktoptheme/breeze-dark` and only changes the panel colors.
+The generator scripts in this repository use the same license. You may copy,
+modify and redistribute the styles under those terms, without warranty; the
+full text is in [LICENSE](LICENSE).
+
+**Disclaimer:** Windows is a registered trademark of Microsoft Corporation. This is an independent open-source community project inspired by its classic color palette and is not affiliated with, endorsed, or sponsored by Microsoft.
 
 
