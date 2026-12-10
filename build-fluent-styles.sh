@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: LGPL-2.1-or-later
-set -e
+set -Eeuo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
 
 # ==============================================================================
 # Breeze Fluent Panel Collection - KDE Plasma 6 Style Generator
@@ -9,7 +12,7 @@ set -e
 SOURCE_THEME="/usr/share/plasma/desktoptheme/breeze-dark"
 BUILD_DIR="./build"
 DIST_DIR="./dist"
-AUTHOR="Ricardo Lisboa"
+AUTHOR="${AUTHOR:-Ricardo Lisboa}"
 
 if [ ! -d "$SOURCE_THEME" ]; then
     echo "Error: Base theme not found at $SOURCE_THEME"
@@ -25,7 +28,7 @@ PALETTE=(
     "breeze-fluent-default-blue|Breeze Fluent Default Blue|0,90,158|#005A9E"
     "breeze-fluent-cobalt|Breeze Fluent Cobalt|0,78,140|#004E8C"
     "breeze-fluent-teal|Breeze Fluent Teal|0,95,86|#005F56"
-    "breeze-fluent-mint-dark|Breeze Fluent Dark Mint|1,102,88|#016658"
+    "breeze-fluent-mint-dark|Breeze Fluent Mint Dark|1,102,88|#016658"
     "breeze-fluent-emerald|Breeze Fluent Emerald|12,94,12|#0C5E0C"
     "breeze-fluent-crimson|Breeze Fluent Crimson|168,14,26|#A80E1A"
     "breeze-fluent-brick-red|Breeze Fluent Brick Red|150,34,37|#962225"
@@ -60,7 +63,7 @@ for ITEM in "${PALETTE[@]}"; do
         "Description": "Minimalist colored panel ($HEX_VAL) inspired by the Windows 10 palette for KDE Plasma 6, with Opaque and Adaptive transparency support.",
         "EnabledByDefault": true,
         "Id": "$THEME_ID",
-        "License": "LGPL-2.1+",
+        "License": "LGPL-2.1-or-later",
         "Name": "$THEME_NAME",
         "Version": "1.1"
     },
