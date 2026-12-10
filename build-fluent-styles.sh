@@ -48,7 +48,7 @@ for ITEM in "${PALETTE[@]}"; do
     THEME_PATH="$BUILD_DIR/$THEME_ID"
 
     # Copy full base theme structure so Opacity (Opaque/Adaptive) stays unlocked
-    cp -r "$SOURCE_THEME" "$THEME_PATH"
+    cp -a "$SOURCE_THEME" "$THEME_PATH"
     rm -f "$THEME_PATH/metadata.json"
 
     cat << META > "$THEME_PATH/metadata.json"
@@ -75,7 +75,10 @@ META
     sed -i "/^\[Colors:Window\]/,/^\[/ s/^BackgroundNormal=.*/BackgroundNormal=$RGB_VAL/" "$THEME_PATH/colors"
     sed -i "/^\[Colors:Complementary\]/,/^\[/ s/^BackgroundNormal=.*/BackgroundNormal=$RGB_VAL/" "$THEME_PATH/colors"
 
-    tar -czf "$DIST_DIR/${THEME_ID}.tar.gz" -C "$BUILD_DIR" "$THEME_ID"
+    # Reproducible archive: fixed order, mtime and ownership, so rebuilding
+    # without changing the palette produces byte-identical files.
+    tar --sort=name --mtime='@0' --owner=0 --group=0 --numeric-owner \
+        -czf "$DIST_DIR/${THEME_ID}.tar.gz" -C "$BUILD_DIR" "$THEME_ID"
     echo " [OK] Created: ${THEME_ID}.tar.gz ($HEX_VAL)"
 done
 
