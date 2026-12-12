@@ -63,7 +63,7 @@ Each style applies a rich accent color **exclusively** to the panel/taskbar—su
 
 If you only want one specific color without cloning the repository:
 
-1. Download the desired `.tar.gz` archive from the from the dist/ directory.
+1. Download the desired `.tar.gz` archive from the **[Releases](https://github.com/ricardo-lisboa2024/kde-breeze-fluent-panels-plasma6/releases)** page (or directly from the **KDE Store**).
 2. Extract it into your local Plasma themes directory:
    ```bash
    tar -xzf breeze-fluent-default-blue.tar.gz -C ~/.local/share/plasma/desktoptheme/
