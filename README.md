@@ -2,7 +2,7 @@
 
 ![Breeze Fluent Panel Collection Preview](Colors_Palette.jpeg)
 
-I've always missed having more colors for the **KDE** taskbar and, with the help of AI, I decided to create my own **collection of 15 minimalist Plasma Styles** for **KDE Plasma 6** inspired by the classic Windows 10 taskbar color palette, tuned for high contrast with white taskbar icons and text.
+I've always missed having more colors for the **KDE** taskbar and, with the help of AI, I decided to create my own **collection of 32 minimalist Plasma Styles** for **KDE Plasma 6** inspired by the classic Windows 10/11 taskbar color palette, tuned for high contrast with white taskbar icons and text.
 
 Each style applies a rich accent color **exclusively** to the panel/taskbar—supporting Opaque, Adaptive, and Translucent panel modes—while keeping the clean **Breeze** look for windows, menus, and pop-ups with **zero** third-party widgets or background scripts.
 
@@ -37,6 +37,23 @@ Each style applies a rich accent color **exclusively** to the panel/taskbar—su
 | **Breeze Fluent Steel** | `breeze-fluent-steel` | `#3C4552` | `60, 69, 82` |
 | **Breeze Fluent Storm** | `breeze-fluent-storm` | `#363E42` | `54, 62, 66` |
 | **Breeze Fluent Charcoal** | `breeze-fluent-charcoal` | `#181818` | `24, 24, 24` |
+| **Breeze Fluent Bloom Blue** | `breeze-fluent-bloom-blue` | `#004578` | `0, 69, 120` |
+| **Breeze Fluent Royal Blue** | `breeze-fluent-royal-blue` | `#103F91` | `16, 63, 145` |
+| **Breeze Fluent Cerulean** | `breeze-fluent-cerulean` | `#005A78` | `0, 90, 120` |
+| **Breeze Fluent Ocean Teal** | `breeze-fluent-ocean-teal` | `#035C54` | `3, 92, 84` |
+| **Breeze Fluent Sage Green** | `breeze-fluent-sage-green` | `#1F5E3B` | `31, 94, 59` |
+| **Breeze Fluent Forest Green** | `breeze-fluent-forest-green` | `#0F5C1E` | `15, 92, 30` |
+| **Breeze Fluent Amber Gold** | `breeze-fluent-amber-gold` | `#8A4F00` | `138, 79, 0` |
+| **Breeze Fluent Terracotta** | `breeze-fluent-terracotta` | `#8F321E` | `143, 50, 30` |
+| **Breeze Fluent Crimson Rose** | `breeze-fluent-crimson-rose` | `#8C1D29` | `140, 29, 41` |
+| **Breeze Fluent Magenta Plum** | `breeze-fluent-magenta-plum` | `#731A5E` | `115, 26, 94` |
+| **Breeze Fluent Orchid Purple** | `breeze-fluent-orchid-purple` | `#55348C` | `85, 52, 140` |
+| **Breeze Fluent Periwinkle** | `breeze-fluent-periwinkle` | `#3B4B8C` | `59, 75, 140` |
+| **Breeze Fluent Mica Slate** | `breeze-fluent-mica-slate` | `#323A45` | `50, 58, 69` |
+| **Breeze Fluent Graphite** | `breeze-fluent-graphite` | `#36383B` | `54, 56, 59` |
+| **Breeze Fluent Warm Taupe** | `breeze-fluent-warm-taupe` | `#4A433E` | `74, 67, 62` |
+| **Breeze Fluent Obsidian** | `breeze-fluent-obsidian` | `#1C1E21` | `28, 30, 33` |
+| **Breeze Fluent Cold Blue** | `breeze-fluent-cold-blue` | `#005467` | `0, 84, 103` |
 
 ---
 
@@ -48,7 +65,7 @@ Each style applies a rich accent color **exclusively** to the panel/taskbar—su
    cd kde-breeze-fluent-panels-plasma6
    ```
 
-2. Run the automated installer (builds and installs all 15 styles locally):
+2. Run the automated installer (builds and installs all 32 styles locally):
    ```bash
    chmod +x build-fluent-styles.sh install-all.sh
    ./install-all.sh
